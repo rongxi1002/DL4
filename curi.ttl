@@ -1,0 +1,77 @@
+@prefix edu: <http://example.org/elementary-education/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# --- 클래스 정의 ---
+edu:CurriculumSubject a rdfs:Class ; rdfs:label "교과" .
+edu:AchievementStandard a rdfs:Class ; rdfs:label "성취기준" .
+
+# --- 교과 정의 ---
+edu:Korean a edu:CurriculumSubject ; rdfs:label "국어" .
+edu:SocialStudies a edu:CurriculumSubject ; rdfs:label "사회" .
+edu:Science a edu:CurriculumSubject ; rdfs:label "과학" .
+edu:PhysicalEducation a edu:CurriculumSubject ; rdfs:label "체육" .
+
+# --- 성취기준 데이터 (국어) ---
+edu:ST_2K0101 a edu:AchievementStandard ;
+    edu:code "[2국01-01]" ;
+    edu:subject edu:Korean ;
+    rdfs:label "중요한 내용이나 일이 일어난 순서를 고려하며 듣고 말하기".
+
+edu:ST_2K0102 a edu:AchievementStandard ;
+    edu:code "[2국01-02]" ;
+    edu:subject edu:Korean ;
+    rdfs:label "바르고 고운 말로 서로의 감정을 나누며 듣고 말하기".
+
+edu:ST_2K0103 a edu:AchievementStandard ;
+    edu:code "[2국01-03]" ;
+    edu:subject edu:Korean ;
+    rdfs:label "상대의 말을 집중하여 듣고 말차례를 지키며 대화하기"[cite: 2].
+
+# --- 성취기준 데이터 (사회) ---
+edu:ST_4S0101 a edu:AchievementStandard ;
+    edu:code "[4사01–01]" ;
+    edu:subject edu:SocialStudies ;
+    rdfs:label "주변 여러 장소에서의 경험과 느낌 표현 및 장소감 나누기"[cite: 6].
+
+edu:ST_4S0201 a edu:AchievementStandard ;
+    edu:code "[4사02-01]" ;
+    edu:subject edu:SocialStudies ;
+    rdfs:label "시간의 흐름 경험 사례를 통한 역사의 시간 개념 이해"[cite: 8].
+
+edu:ST_4S0403 a edu:AchievementStandard ;
+    edu:code "[4사04-03]" ;
+    edu:subject edu:SocialStudies ;
+    rdfs:label "통신수단의 변화에 따른 정보 교류와 의사소통 방식 변화 설명"[cite: 14].
+
+# --- 성취기준 데이터 (과학) ---
+edu:ST_4SC0101 a edu:AchievementStandard ;
+    edu:code "[4과01-01]" ;
+    edu:subject edu:Science ;
+    rdfs:label "일상생활 속 힘과 관련된 현상 관찰"[cite: 15].
+
+edu:ST_4SC0104 a edu:AchievementStandard ;
+    edu:code "[4과01-04]" ;
+    edu:subject edu:Science ;
+    rdfs:label "지레, 빗면 등 도구를 이용한 힘의 효율성 조사 및 공유"[cite: 17].
+
+edu:ST_4SC0201 a edu:AchievementStandard ;
+    edu:code "[4과02-01]" ;
+    edu:subject edu:Science ;
+    rdfs:label "동물 관찰 및 특징에 따른 분류"[cite: 18].
+
+# --- 성취기준 데이터 (체육) ---
+edu:ST_4PE0101 a edu:AchievementStandard ;
+    edu:code "[4체01-01]" ;
+    edu:subject edu:PhysicalEducation ;
+    rdfs:label "운동과 체력의 의미 및 관계 파악"[cite: 27].
+
+edu:ST_4PE0202 a edu:AchievementStandard ;
+    edu:code "[4체02-02]" ;
+    edu:subject edu:PhysicalEducation ;
+    rdfs:label "기본 움직임 기술의 의미와 종류 이해 및 스포츠와의 관계 파악"[cite: 31].
+
+edu:ST_4PE0206 a edu:AchievementStandard ;
+    edu:code "[4체02-06]" ;
+    edu:subject edu:PhysicalEducation ;
+    rdfs:label "전략형 스포츠에 적합한 기본 움직임 기술 파악 및 시도"[cite: 34].

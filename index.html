@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>초등학교 교육과정 시각화 도우미</title>
+    <!-- Google Fonts for a friendly look -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nanum+Gothic:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- vis-network library -->
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎈 초등학교 교육과정 돋보기 🎈</h1>
+        <p>선생님과 함께 교육과정 여행을 떠나요!</p>
+        <p class="notice">(💡 꿀팁: 과목 동그라미를 누르면 국가교육과정 정보센터로 이동해요!)</p>
+    </header>
+
+    <main>
+        <!-- Visualization Section -->
+        <section id="visualization-container">
+            <div id="network-graph"></div>
+            <div id="info-panel" class="hidden">
+                <h3 id="info-title">제목</h3>
+                <p id="info-content">내용</p>
+                <button onclick="closeInfoPanel()">닫기</button>
+            </div>
+        </section>
+
+        <!-- Chatbot Section -->
+        <section id="chatbot-container">
+            <div class="chat-header">
+                <span>🤖 교육과정 똑순이</span>
+                <span class="status">온라인</span>
+            </div>
+            <div id="chat-history" class="chat-history">
+                <div class="message bot-message">
+                    안녕! 나는 교육과정 똑순이야. <br>
+                    궁금한 교육과정 내용이 있으면 물어봐줘! <br>
+                    예: "국어에는 뭐가 있어?", "[2국01-01]이 뭐야?"
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="질문을 입력하세요..." onkeypress="handleKeyPress(event)">
+                <button onclick="sendMessage()">보내기</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
